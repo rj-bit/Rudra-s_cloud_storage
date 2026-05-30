@@ -1,0 +1,6 @@
+boto3
+pillow
+python-dotenv
+ttkbootstrap
+tkinterdnd2
+customtkinter

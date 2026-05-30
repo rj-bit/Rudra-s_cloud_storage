@@ -1,0 +1,646 @@
+# RUDRA'S CLOUD STORAGE
+
+# USER MANUAL
+
+Version 1.0
+
+---
+
+# TABLE OF CONTENTS
+
+1. Introduction
+2. System Requirements
+3. Installation Guide
+4. AWS Configuration
+5. Launching the Application
+6. User Interface Overview
+7. Uploading Files
+8. Downloading Files
+9. Searching Files
+10. Deleting Files
+11. Refreshing Bucket Contents
+12. User Manual Window
+13. Bug Reporting
+14. Contact Information
+15. Troubleshooting
+16. Frequently Asked Questions
+17. Security Guidelines
+18. Best Practices
+19. Support Information
+
+---
+
+# 1. INTRODUCTION
+
+Welcome to Rudra's Cloud Storage.
+
+Rudra's Cloud Storage is a desktop application designed to simplify cloud storage management using Amazon S3.
+
+The application allows users to:
+
+* Upload files
+* Download files
+* Search files
+* Delete files
+* View cloud storage contents
+
+through a modern graphical interface.
+
+No AWS Console knowledge is required.
+
+---
+
+# 2. SYSTEM REQUIREMENTS
+
+## Minimum Requirements
+
+Operating System:
+
+* Windows 10
+* Windows 11
+* Linux
+* macOS
+
+Processor:
+
+* Dual Core CPU
+
+Memory:
+
+* 4 GB RAM
+
+Storage:
+
+* 500 MB free space
+
+Internet:
+
+* Active internet connection
+
+---
+
+## Software Requirements
+
+* Python 3.10 or later
+* AWS Account
+* AWS CLI
+* Amazon S3 Bucket
+
+---
+
+# 3. INSTALLATION GUIDE
+
+## Step 1: Install Python
+
+Download Python from:
+
+https://www.python.org
+
+Verify installation:
+
+```bash id="s3f0i2"
+python --version
+```
+
+---
+
+## Step 2: Install Required Packages
+
+Run:
+
+```bash id="yw7kqv"
+pip install customtkinter boto3 pillow
+```
+
+or
+
+```bash id="5xk7ja"
+pip install -r requirements.txt
+```
+
+---
+
+## Step 3: Install AWS CLI
+
+Download AWS CLI from:
+
+https://aws.amazon.com/cli/
+
+Verify installation:
+
+```bash id="jfpbgt"
+aws --version
+```
+
+---
+
+# 4. AWS CONFIGURATION
+
+Before running the application, configure AWS credentials.
+
+Run:
+
+```bash id="j8ll4y"
+aws configure
+```
+
+Enter:
+
+```text id="mff9b2"
+AWS Access Key ID
+AWS Secret Access Key
+Default Region
+Output Format
+```
+
+Example:
+
+```text id="htrqj7"
+AWS Access Key ID: AKIA...
+AWS Secret Access Key: ************
+Region: ap-south-1
+Output: json
+```
+
+The application automatically uses these credentials.
+
+---
+
+# 5. LAUNCHING THE APPLICATION
+
+Navigate to the project folder.
+
+Run:
+
+```bash id="yjvfz9"
+python app.py
+```
+
+The application window will appear.
+
+---
+
+# 6. USER INTERFACE OVERVIEW
+
+The application consists of the following sections.
+
+---
+
+## Navigation Bar
+
+Displays:
+
+* Application Logo
+* Application Name
+* Connected Bucket Name
+
+---
+
+## Search Section
+
+Contains:
+
+* Search Bar
+* Search Button
+* Download Button
+* Delete Button
+
+---
+
+## Action Buttons
+
+Contains:
+
+* Upload
+* Refresh
+* User Manual
+* Report Bug
+* Contact
+
+---
+
+## File Display Area
+
+Displays:
+
+* File Names
+* File Sizes
+* Bucket Contents
+
+---
+
+# 7. UPLOADING FILES
+
+The Upload feature allows users to store files in Amazon S3.
+
+## Steps
+
+Step 1:
+
+Click:
+
+```text id="qvkgrw"
+Upload
+```
+
+Step 2:
+
+Select a file from your computer.
+
+Step 3:
+
+Click:
+
+```text id="wn4o2v"
+Open
+```
+
+Step 4:
+
+Wait for upload completion.
+
+Step 5:
+
+Success message appears.
+
+Example:
+
+```text id="r5nvkg"
+report.pdf uploaded successfully.
+```
+
+---
+
+# 8. DOWNLOADING FILES
+
+The Download feature retrieves files from cloud storage.
+
+## Steps
+
+Step 1:
+
+Enter the exact file name.
+
+Example:
+
+```text id="i7fxzc"
+report.pdf
+```
+
+Step 2:
+
+Click:
+
+```text id="b7uwjv"
+Download
+```
+
+Step 3:
+
+Choose destination folder.
+
+Step 4:
+
+Wait for download completion.
+
+Step 5:
+
+Success message appears.
+
+---
+
+# 9. SEARCHING FILES
+
+Search allows users to locate files quickly.
+
+## Steps
+
+Step 1:
+
+Enter a file prefix.
+
+Example:
+
+```text id="qj8izj"
+report
+```
+
+Step 2:
+
+Click:
+
+```text id="13t6qr"
+Search
+```
+
+Step 3:
+
+Matching files appear.
+
+Example:
+
+```text id="zbhr9e"
+report.pdf
+report_backup.pdf
+report_final.pdf
+```
+
+---
+
+# 10. DELETING FILES
+
+The Delete feature permanently removes files from S3.
+
+## Warning
+
+Deleted files cannot be recovered unless backups exist.
+
+---
+
+## Steps
+
+Step 1:
+
+Enter the exact file name.
+
+Example:
+
+```text id="z9w1x5"
+report.pdf
+```
+
+Step 2:
+
+Click:
+
+```text id="kl8m3x"
+Delete
+```
+
+Step 3:
+
+Confirmation dialog appears.
+
+Example:
+
+```text id="83mwt7"
+Are you sure you want to delete report.pdf?
+```
+
+Step 4:
+
+Click:
+
+```text id="j5tgo5"
+Yes
+```
+
+Step 5:
+
+File is removed.
+
+---
+
+# 11. REFRESHING BUCKET CONTENTS
+
+Refresh updates the file listing.
+
+## Steps
+
+Click:
+
+```text id="j2i8vn"
+Refresh
+```
+
+The latest cloud contents are displayed.
+
+Use this after:
+
+* Uploads
+* Downloads
+* Deletions
+
+---
+
+# 12. USER MANUAL WINDOW
+
+The application contains a built-in manual.
+
+Access:
+
+```text id="8i3tbw"
+User Manual
+```
+
+Contents include:
+
+* Installation Guide
+* Upload Instructions
+* Download Instructions
+* AWS Integration
+* Troubleshooting
+
+---
+
+# 13. BUG REPORTING
+
+The Bug Report feature allows users to report issues.
+
+## Steps
+
+Step 1:
+
+Click:
+
+```text id="tgs6ih"
+Report Bug
+```
+
+Step 2:
+
+Describe the issue.
+
+Example:
+
+```text id="5t6l0k"
+Download button does not work.
+```
+
+Step 3:
+
+Click:
+
+```text id="5k98n9"
+Submit
+```
+
+---
+
+# 14. CONTACT INFORMATION
+
+Click:
+
+```text id="8ozvul"
+Contact
+```
+
+The Contact window displays:
+
+* Support Email
+* GitHub Information
+* Website Information
+* Developer Information
+
+---
+
+# 15. TROUBLESHOOTING
+
+## Problem 1
+
+AWS Credentials Not Found
+
+Solution:
+
+Run:
+
+```bash id="k3x7ya"
+aws configure
+```
+
+---
+
+## Problem 2
+
+No S3 Bucket Found
+
+Solution:
+
+Create a bucket using AWS Console.
+
+---
+
+## Problem 3
+
+Upload Failed
+
+Possible Causes:
+
+* Internet connection problem
+* Insufficient permissions
+* Bucket access issue
+
+---
+
+## Problem 4
+
+Download Failed
+
+Possible Causes:
+
+* Incorrect file name
+* Missing object
+* Network issue
+
+---
+
+## Problem 5
+
+Delete Failed
+
+Possible Causes:
+
+* Missing permission
+
+Required:
+
+```text id="g8r65k"
+s3:DeleteObject
+```
+
+---
+
+# 16. FREQUENTLY ASKED QUESTIONS
+
+## Q1. Does the application store AWS credentials?
+
+No.
+
+Credentials remain managed by AWS CLI.
+
+---
+
+## Q2. Can I use multiple buckets?
+
+Current version uses the first available bucket.
+
+---
+
+## Q3. Can I upload folders?
+
+Not currently.
+
+---
+
+## Q4. Is AWS required?
+
+Yes.
+
+Amazon S3 serves as the storage backend.
+
+---
+
+## Q5. Can deleted files be recovered?
+
+Not through the application.
+
+Recovery depends on AWS backup and versioning configurations.
+
+---
+
+# 17. SECURITY GUIDELINES
+
+For safe operation:
+
+* Protect AWS credentials.
+* Use least-privilege IAM policies.
+* Enable MFA where possible.
+* Use encrypted storage.
+* Avoid sharing credentials.
+
+---
+
+# 18. BEST PRACTICES
+
+Recommended practices:
+
+* Organize files logically.
+* Maintain backups.
+* Use descriptive filenames.
+* Review IAM permissions regularly.
+* Monitor AWS storage usage.
+
+---
+
+# 19. SUPPORT INFORMATION
+
+Project:
+
+Rudra's Cloud Storage
+
+Technology Stack:
+
+* Python
+* CustomTkinter
+* Boto3
+* AWS S3
+
+Version:
+
+1.0
+
+For technical support, use the Contact feature inside the application.
+
+---
+
+# END OF USER MANUAL
