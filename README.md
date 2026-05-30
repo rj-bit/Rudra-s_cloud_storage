@@ -85,13 +85,13 @@ rudras-cloud-storage/
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/rudras-cloud-storage.git
+git clone https://github.com/rj-bit/Rudra-s_cloud_storage.git
 ```
 
 ## 2. Enter Project Folder
 
 ```bash
-cd rudras-cloud-storage
+cd Rudra-s_cloud_storage
 ```
 
 ## 3. Install Dependencies
